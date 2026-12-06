@@ -8,6 +8,7 @@ export const projectsData: Project[] = [
     image: "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?q=80&w=2070&auto=format&fit=crop",
     tags: ["UX Research", "Wireframing", "Usability Testing", "Conversion Optimization"],
     category: "ux",
+    hidden: true,
     figmaLink: "https://www.figma.com/file/dNDQE8empaoEHZ2QU4vw6A/Safe-Space-Corporate-%26-random-(Copy)"
   },
   {
@@ -17,6 +18,7 @@ export const projectsData: Project[] = [
     image: "https://images.unsplash.com/photo-1587440871875-191322ee64b0?q=80&w=2071&auto=format&fit=crop",
     tags: ["UX Design", "User Testing", "Lead Generation", "AI-Assisted Design"],
     category: "ux",
+    hidden: true,
     figmaLink: "https://www.figma.com/file/example-storytelling-game"
   },
   {

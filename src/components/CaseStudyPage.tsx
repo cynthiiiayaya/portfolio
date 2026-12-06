@@ -18,12 +18,12 @@ const CaseStudyPage = () => {
     setModalOpen(true);
   };
   
-  // Direct to specific case study pages for certain IDs
-  if (id === "2") {
-    return <Navigate to="/case-study/2" />;
-  }
-  
   const project = projectsData.find(p => p.id.toString() === id);
+
+  // Hidden case studies are not reachable while the site is being updated
+  if (project?.hidden) {
+    return <Navigate to="/" replace />;
+  }
 
   if (!project) {
     return (

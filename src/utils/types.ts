@@ -7,6 +7,7 @@ export interface Project {
   category: string;
   pdfUrl?: string;
   figmaLink?: string;
+  hidden?: boolean;
 }
 
 export interface CaseStudy {
